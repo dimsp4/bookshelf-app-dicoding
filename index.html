@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bookshelf App</title>
+
+  <!-- Impor script kamu di sini -->
+  <!-- Lampirkan `defer` jika pemanggilan dilakukan dalam <head> -->
+  <script defer src="main.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main>
+    <header>
+      <div class="l-header">
+        <img src="assets/images/self-logo.png" alt="logo" class="self-logo">
+      </div>
+      <div class="r-header">
+        <form class="searchBox" id="searchBook" data-testid="searchBookForm">
+          <input class="searchInput" id="searchBookTitle" type="text" data-testid="searchBookFormTitleInput"
+            placeholder="Search by title" />
+          <button class="searchButton" id="searchSubmit" type="submit" data-testid="searchBookFormSubmitButton">
+            <img src="assets/images/black-search.png" alt="search" class="searchIcon">
+          </button>
+        </form>
+        <div class="vl"></div>
+        <a href="http://www.linkedin.com/in/dimsp4" target="_blank">
+          <button class="custom-button">Contact Me</button>
+        </a>
+      </div>
+    </header>
+    <section>
+      <h1 class="hero-title">BOOKSHELF APP</h1>
+      <form id="bookForm" data-testid="bookForm">
+        <input id="bookFormId" hidden type="text"/>
+        <div class="bookform-component">
+          <label class="bookform-title" for="bookFormTitle">Title</label>
+          <input class="bookform-input" id="bookFormTitle" type="text" required data-testid="bookFormTitleInput" />
+        </div>
+        <div class="bookform-component">
+          <label class="bookform-title" for="bookFormAuthor">Writer</label>
+          <input class="bookform-input" id="bookFormAuthor" type="text" required data-testid="bookFormAuthorInput" />
+        </div>
+        <div class="bookform-component">
+          <label class="bookform-title" for="bookFormYear">Year</label>
+          <input class="bookform-input" id="bookFormYear" type="number" required data-testid="bookFormYearInput" />
+        </div>
+        <div>
+          <label class="bookform-component-check" for="bookFormIsComplete">
+            <input class="bookform-input-check" id="bookFormIsComplete" type="checkbox"
+              data-testid="bookFormIsCompleteCheckbox" />
+            <span class="checkmark"></span>
+            Complete
+          </label>
+        </div>
+        <button class="custom-button" id="bookFormSubmit" type="submit" data-testid="bookFormSubmitButton">
+          Submit
+        </button>
+      </form>
+    </section>
+  </main>
+  <aside>
+    <div class="section-icon">
+      <section class="section-icon-title">
+        <img src="assets/images/uncheck.png" alt="uncheck" class="iconTitle">
+      </section>
+      <section class="section-icon-title">
+        <img src="assets/images/check.png" alt="check" class="iconTitle">
+      </section>
+    </div>
+    <div class="vl"></div>
+    <div class="aside-section">
+      <section class="incomplete-section">
+        <div class="section-box" id="incompleteBookList" data-testid="incompleteBookList">
+        </div>
+      </section>
+  
+      <section class="complete-section">
+        <div class="section-box" id="completeBookList" data-testid="completeBookList">
+        </div>
+      </section>
+    </div>
+  </aside>
+</body>
+
+</html>

@@ -1,0 +1,302 @@
+body {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    font-family: "Neue Haas", sans-serif;
+    font-size: medium;
+    background-color: #e05c5c;
+    margin: 20px 50px;
+    /* overflow: hidden; */
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+main {
+    margin: 30px 20px 0px 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+main section {
+    width: 50vw;
+}
+
+input:focus {
+    outline: none;
+    background-color: transparent;
+}
+
+input::placeholder {
+    color: rgba(0, 0, 0, 0.3);
+}
+
+aside {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    margin-left: 40px;
+}
+
+.aside-section {
+    width: 100%;
+}
+
+.section-icon {
+    height: 100%;
+}
+
+.section-icon-title {
+    height: 50%;
+}
+
+.iconTitle {
+    margin-top: 15px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.vl {
+    border-left: 2px solid black;
+    margin: 0px 15px;
+    height: 100%;
+}
+
+.hl {
+    border-bottom: 1px solid black;
+    margin: 15px 0;
+    width: 100%;
+    opacity: 50%;
+}
+
+.custom-button {
+    height: 40px;
+    padding: 0 32px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    background-color: transparent;
+    color: black;
+    background-color: #e05c5c;
+    border: 2px solid black;
+    border-radius: 50px;
+    box-shadow: 3px 3px 0 0 black;
+    cursor: pointer;
+}
+
+.custom-button[type=submit] {
+    margin-top: 20px;
+}
+
+.searchBox {
+    border: 2px solid black;
+    height: 40px;
+    border-radius: 40px;
+}
+
+.searchIcon {
+    height: 20px;
+    object-fit: contain;
+}
+
+.searchBox:hover>.searchInput {
+    width: 200px;
+    padding: 0 6px 0 15px;
+}
+
+.searchButton {
+    float: right;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    border: 0px;
+    background-color: transparent;
+    justify-content: center;
+    align-items: center;
+    transition: 0.4s;
+}
+
+.searchButton:hover {
+    cursor: pointer;
+}
+
+.searchInput {
+    border: none;
+    background: none;
+    outline: none;
+    float: left;
+    padding: 0;
+    color: black;
+    font-size: 13px;
+    transition: 0.4s;
+    line-height: 40px;
+    width: 0px;
+}
+
+.r-header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.self-logo {
+    height: 50px;
+    object-fit: contain;
+}
+
+.hero-title {
+    font-size: 80px;
+    margin: 20px 0 10px 0;
+}
+
+.app-title {
+    margin-left: 15px;
+    font-weight: 600;
+}
+
+.bookform-component {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    margin-top: 10px;
+}
+
+.bookform-title {
+    font-style: italic;
+    font-size: large;
+}
+
+.bookform-component-check {
+    display: block;
+    position: relative;
+    cursor: pointer;
+    padding: 0 0 0 35px;
+    margin: 20px 0 20px 0;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+.bookform-component-check input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+
+.checkmark {
+    position: absolute;
+    top: -5px;
+    left: 0;
+    height: 25px;
+    width: 25px;
+    background-color: transparent;
+    border: 2px solid black;
+}
+
+.bookform-component-check:hover input~.checkmark {
+    background-color: rgba(0, 0, 0, 0.3)
+}
+
+.bookform-component-check input:checked~.checkmark {
+    background-color: transparent;
+}
+
+.checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+
+.bookform-component-check input:checked~.checkmark:after {
+    display: block;
+}
+
+.bookform-component-check .checkmark:after {
+    left: 9px;
+    top: 5px;
+    width: 5px;
+    height: 10px;
+    border: solid black;
+    border-width: 0 3px 3px 0;
+    -webkit-transform: rotate(45deg);
+    -ms-transform: rotate(45deg);
+    transform: rotate(45deg);
+}
+
+.bookform-input {
+    background-color: transparent;
+    color: black;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 6px 10px;
+    margin-top: 5px;
+}
+
+.bookform-submit {
+    height: 40px;
+    padding: 0 32px;
+    background-color: black;
+    color: whitesmoke;
+    border: 0px;
+    border-radius: 50px;
+}
+
+.incomplete-section,
+.complete-section {
+    width: 100%;
+    height: 50%;
+}
+
+.section-title {
+    display: flex;
+    justify-content: center;
+    border: 2px solid black;
+    border-radius: 10px 10px 0 0;
+}
+
+.section-box {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    align-items: start;
+    padding: 0 15px 0 15px;
+    overflow-y: scroll;
+    scrollbar-width: none;
+}
+
+.section-box[id=incompleteBookList] {
+    border-bottom: 2px solid black;
+}
+
+.icon-button {
+    object-fit: contain;
+    width: 30px;
+    height: 30px;
+}
+
+.action-button {
+    background-color: #e05c5c;
+    border-radius: 10px;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    margin-left: 10px;
+    border: 2px solid black;
+    box-shadow: 3px 3px 0 0 black;
+}
+
+.action-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    margin-bottom: 20px;
+}
+
+.book-container {
+width: 100%;
+}
